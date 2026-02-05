@@ -38,7 +38,14 @@
   <br/>
   <br/>
   
-  [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=christianpredoianu&theme=blueberry_duo)](https://git.io/streak-stats)
+
+
+<!-- GitHub Streak -->
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChristianPredoianu&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+<!-- Top Languages -->
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)](https://github.com/YOUR_USERNAME/github-readme-stats)
+
   
   <br/>
   <br/>
