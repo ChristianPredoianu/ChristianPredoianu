@@ -1,46 +1,55 @@
-<!-- Header Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:38BDF8&height=200&section=header&text=Christian%20Predoianu&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Frontend%20Developer%20%7C%20React%20%E2%80%A2%20Next.js%20%E2%80%A2%20TypeScript&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
-</div>
-
-<!-- Typing Intro -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+fast%2C+accessible%2C+scalable+web+applications.;Crafting+clean+interfaces+with+React%2C+Next.js+%26+TypeScript.;Focused+on+component+architecture+and+user+experience." alt="Typing SVG" />
-  </a>
-</div>
-
-<br />
-
-<!-- About Me -->
-### 👨‍💻 About Me
-
-
-- 🧩 Focused on **Next.js (App Router)**, **React**, **TypeScript**, and **Tailwind CSS** with clean, modular component architecture.
-- 🎯 Passionate about responsive UI, web accessibility (**WCAG**), and maintainable frontend engineering.
-- 📍 Based in **Sweden** 🇸🇪
-
-<br />
-
-<!-- Tech Stack (Cohesive Dark Slate + Brand Logo Colors) -->
-### 🛠️ Tech Stack
-
-#### **Core & Frameworks**
-<p>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
-  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /></a>
-  <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue.js-0F172A?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" /></a>
-  <a href="https://nuxt.com/"><img src="https://img.shields.io/badge/Nuxt-0F172A?style=for-the-badge&logo=nuxt&logoColor=00DC82" alt="Nuxt" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" /></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6D28D9,100:06B6D4&height=200&section=header&text=Frontend%20Developer&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36" width="100%" alt="Frontend Developer" />
 </p>
 
-#### **Styling & Accessibility**
-<p>
-  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" /></a>
-  <a href="https://sass-lang.com/"><img src="https://img.shields.io/badge/Sass-0F172A?style=for-the-badge&logo=sass&logoColor=CC6699" alt="Sass" /></a>
-  <a href="https://getbem.com/"><img src="https://img.shields.io/badge/BEM-0F172A?style=for-the-badge&logo=bem&logoColor=FFFFFF" alt="BEM" /></a>
-  <a href="https://getbootstrap.com/"><img src="https://img.shields.io/badge/Bootstrap-0F172A?style=for-the-badge&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" /></a>
-  <a href="
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+fast%2C+accessible+interfaces;Vue+%26+Nuxt+%7C+React+%26+Next.js;Design+in+Figma%2C+ship+in+code" alt="Building fast, accessible interfaces with Vue, Nuxt, React and Next.js" />
+</p>
+
+<h3 align="center">Languages</h3>
+
+<p align="center">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="52" height="52" alt="JavaScript" title="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="52" height="52" alt="TypeScript" title="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="52" height="52" alt="HTML5" title="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="52" height="52" alt="CSS3" title="CSS3" /></a>
+</p>
+
+<h3 align="center">Frameworks</h3>
+
+<p align="center">
+  <a href="https://vuejs.org/"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="52" height="52" alt="Vue" title="Vue" /></a>
+  <a href="https://nuxt.com/"><img src="https://skillicons.dev/icons?i=nuxtjs&theme=dark" width="52" height="52" alt="Nuxt" title="Nuxt" /></a>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="52" height="52" alt="React" title="React" /></a>
+  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="52" height="52" alt="Next.js" title="Next.js" /></a>
+</p>
+
+<h3 align="center">Styling</h3>
+
+<p align="center">
+  <a href="https://sass-lang.com/"><img src="https://skillicons.dev/icons?i=sass&theme=dark" width="52" height="52" alt="Sass" title="Sass" /></a>
+  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="52" height="52" alt="Tailwind CSS" title="Tailwind CSS" /></a>
+  <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="52" height="52" alt="Bootstrap" title="Bootstrap" /></a>
+</p>
+
+<h3 align="center">Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="52" height="52" alt="GitHub" title="GitHub" />
+  <a href="https://www.npmjs.com/"><img src="https://skillicons.dev/icons?i=npm&theme=dark" width="52" height="52" alt="npm" title="npm" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="52" height="52" alt="VS Code" title="VS Code" /></a>
+  <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="52" height="52" alt="Figma" title="Figma" /></a>
+</p>
+
+<h3 align="center">How I work</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ES6%2B-0D1117?style=for-the-badge&logo=javascript&logoColor=A78BFA" alt="ES6%2B" />
+  <img src="https://img.shields.io/badge/BEM-0D1117?style=for-the-badge&logo=bem&logoColor=A78BFA" alt="BEM" />
+  <img src="https://img.shields.io/badge/Responsive%20design-0D1117?style=for-the-badge" alt="Responsive design" />
+  <img src="https://img.shields.io/badge/WCAG%202.0-0D1117?style=for-the-badge" alt="WCAG 2.0" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6D28D9,100:06B6D4&height=100&section=footer" width="100%" alt="" />
+</p>
