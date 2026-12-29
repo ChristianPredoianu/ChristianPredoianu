@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+fast%2C+accessible+interfaces;Vue+%26+Nuxt+%7C+React+%26+Next.js;Design+in+Figma%2C+ship+in+code" alt="Building fast, accessible interfaces with Vue, Nuxt, React and Next.js" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+fast%2C+accessible+interfaces;Vue+%26+Nuxt+%7C+React+%26+Next.js" alt="Building fast, accessible interfaces with Vue, Nuxt, React and Next.js" />
 </p>
 
 <h3 align="center">Languages</h3>
@@ -44,10 +44,26 @@
 <h3 align="center">How I work</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ES6%2B-0D1117?style=for-the-badge&logo=javascript&logoColor=A78BFA" alt="ES6%2B" />
+  <img src="https://img.shields.io/badge/ES6-0D1117?style=for-the-badge&logo=javascript&logoColor=A78BFA" alt="ES6" />
   <img src="https://img.shields.io/badge/BEM-0D1117?style=for-the-badge&logo=bem&logoColor=A78BFA" alt="BEM" />
   <img src="https://img.shields.io/badge/Responsive%20design-0D1117?style=for-the-badge" alt="Responsive design" />
   <img src="https://img.shields.io/badge/WCAG%202.0-0D1117?style=for-the-badge" alt="WCAG 2.0" />
+</p>
+
+<h3 align="center">GitHub stats</h3>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&border_radius=16&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakNum=FFFFFF&currStreakLabel=A78BFA&sideNums=FFFFFF&sideLabels=A78BFA&dates=8B949E&stroke=30363D" width="100%" alt="GitHub streak and total contributions" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" width="100%" alt="Contribution overview" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=github_dark" width="32%" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=github_dark" width="32%" alt="Top languages by repository" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=github_dark" width="32%" alt="Top languages by commit" />
 </p>
 
 <p align="center">
