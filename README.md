@@ -1,9 +1,18 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6D28D9,100:06B6D4&height=200&section=header&text=Frontend%20Developer&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36" width="100%" alt="Frontend Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6D28D9,100:06B6D4&height=200&section=header&text=Christian%20Predoianu&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36" width="100%" alt="Christian Predoianu" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+fast%2C+accessible+interfaces;Vue+%26+Nuxt+%7C+React+%26+Next.js" alt="Building fast, accessible interfaces with Vue, Nuxt, React and Next.js" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Frontend+Developer;Building+fast%2C+accessible+interfaces;Vue+%26+Nuxt+%7C+React+%26+Next.js" alt="Building fast, accessible interfaces with Vue, Nuxt, React and Next.js" />
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="100" alt="" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/christian-predoianu-369218157"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://christianpredoianu.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <h3 align="center">Languages</h3>
@@ -53,17 +62,17 @@
 <h3 align="center">GitHub stats</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&border_radius=16&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakNum=FFFFFF&currStreakLabel=A78BFA&sideNums=FFFFFF&sideLabels=A78BFA&dates=8B949E&stroke=30363D" width="100%" alt="GitHub streak and total contributions" />
+  <img src="https://streak-stats.demolab.com?user=ChristianPredoianu&hide_border=true&border_radius=16&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakNum=FFFFFF&currStreakLabel=A78BFA&sideNums=FFFFFF&sideLabels=A78BFA&dates=8B949E&stroke=30363D" width="100%" alt="GitHub streak and total contributions" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" width="100%" alt="Contribution overview" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChristianPredoianu&theme=github_dark" width="100%" alt="Contribution overview" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=github_dark" width="32%" alt="GitHub statistics" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=github_dark" width="32%" alt="Top languages by repository" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=github_dark" width="32%" alt="Top languages by commit" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ChristianPredoianu&theme=github_dark" width="32%" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ChristianPredoianu&theme=github_dark" width="32%" alt="Top languages by repository" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ChristianPredoianu&theme=github_dark" width="32%" alt="Top languages by commit" />
 </p>
 
 <p align="center">
